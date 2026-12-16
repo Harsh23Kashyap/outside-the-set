@@ -1,0 +1,20 @@
+[
+  {
+    "file": "MurmurHash.h",
+    "source_sha256": "3edec01faea67b099c631dc46056a13cecb50e140047672192df92e60dd31585",
+    "local_sha256": "3edec01faea67b099c631dc46056a13cecb50e140047672192df92e60dd31585",
+    "changed": false
+  },
+  {
+    "file": "Bloomier.h",
+    "source_sha256": "1c63c1b786256cf593305bb811ff6174328ee9cc3b8f762ec718796b2e986d2d",
+    "local_sha256": "8200c9b4bd6897784a7fec9362ead0fba3d2d42119a69c2373b67fd83e78536d",
+    "changed": true
+  },
+  {
+    "file": "Algorithm1.h",
+    "source_sha256": "bd1ad8f2855f8578b6756cc13805076e44b86d2c70a52d6cebe93a30b76efad4",
+    "local_sha256": "bd1ad8f2855f8578b6756cc13805076e44b86d2c70a52d6cebe93a30b76efad4",
+    "changed": false
+  }
+]

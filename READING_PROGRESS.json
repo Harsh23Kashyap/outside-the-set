@@ -1,0 +1,45 @@
+{
+  "updated": "2026-12-16",
+  "faculty": "Aditya Akella",
+  "paper": "ChainedFilter: Combining Membership Filters by Chain Rule",
+  "pdf_version_note": "Official faculty-linked file bears arXiv2308.13632v1 August2023 and SIGMOD2024 headers; not asserted final camera-ready",
+  "text_read_to_eof": true,
+  "text_lines": 1335,
+  "pdf_pages": 15,
+  "figures_visually_reviewed": true,
+  "upstream_commit": "1447fad5921552c7422eb5ed04836b26f9b71728",
+  "fully_read_headers": [
+    "src/Algorithm1.h",
+    "src/Algorithm2.h",
+    "src/Bloomier.h",
+    "src/MurmurHash.h",
+    " Static Dictionary/include/ChainedFilter.h",
+    " Static Dictionary/include/ChainedFilter_fast.h"
+  ],
+  "partially_read_headers": {},
+  "implementation_observations": [
+    "Bloomier constructor shadows FingerSeed member and does not assign member; source observation, runtime impact unmeasured.",
+    "Algorithm2 Layer constructor leaves upper and sum1 uninitialized; source observation, runtime impact unmeasured.",
+    "Application-specific ChainedFilter_fast.h sets fingerprint seed explicitly; not yet fully read and not assumed equivalent."
+  ],
+  "scientific_experiment_frozen": false,
+  "scientific_results_collected": false,
+  "new_mail_sent": false,
+  "technical_failures": [
+    "System python lacks fitz; no paper visual reading claimed."
+  ],
+  "pending": [
+    "Freeze prospective study and compile generator wrapper",
+    "Collect without replacing failed constructions",
+    "Independent replay and application/publication"
+  ],
+  "figure_count": 13,
+  "table_count": 3,
+  "visual_sheets": [
+    "sources/montage-1.png",
+    "sources/montage-2.png",
+    "sources/montage-3.png",
+    "sources/montage-4.png",
+    "sources/montage-5.png"
+  ]
+}

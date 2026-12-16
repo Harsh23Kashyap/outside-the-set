@@ -1,0 +1,30 @@
+{
+  "planned_filters": 12,
+  "planned_queries": 960000,
+  "scientific_collection_started": false,
+  "upstream_commit": "1447fad5921552c7422eb5ed04836b26f9b71728",
+  "files": {
+    "PROTOCOL.md": "b4922ff61d25c66c37e41dd5116ff306100e5a3e299f857a9bf515c6a840a34a",
+    "SOURCE_READING.md": "f3e5e4f65d2e9bf44e4260b0c4482bf6f68819dff688f7c220215300a2916fa3",
+    "READING_PROGRESS.json": "abd153423ce6996a9b29e7d6decd2170dc6fcca0ec21079ac5b05f1c9aab8136",
+    "study/collect.py": "9cf6b3ba2ad44584dbd3e7172be7259c1c09c08b2db3df8e04fd4d3a6430ba04",
+    "study/filter.cpp": "1233f079a207e084761fd0b6ee890545fa93e800225ef454d6e2267bed9bbd64",
+    "study/prepare.py": "19aa36be9e631ebca515333ebcb5bba24b1500df8f6ebe79b3cf93dc2c0dedbb",
+    "qa/integration-copy-final.json": "cfd860c6c3fc79719d23e137a1582570046480ef8f78a557a9f0eebe4e263149",
+    "qa/policy-technical.json": "f4e2207f944c6286f584dc11a25fb3e57ef5947b742979af107267d74505c9ef",
+    "qa/compiler-version.txt": "0313b4d088f6099886e31cfa6949e814be80241734ffb71953981a006878f076",
+    "qa/regular-technical.json": "45b65e6100027bc71da424ff335d6f549eae56c9ab52a5c34e8ab094fbe8648f",
+    "qa/regular-scale-preflight.json": "6575d57bf0eba057bc0abaa22cf2a2dd11a415778c65bb5c1513155b50b289b2",
+    "qa/technical-run.txt": "f9487458c7d0ec44d0c4e6eb5af91da5c6c33e82d58caa7221cffb08d2caee1b",
+    "qa/technical-compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "qa/scientific-compile.log": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+    "build/filter": "4de10e97cce09b40eb0dc101649da0b5e89f42fa39f0fbefa3e77c367cb069ec",
+    "upstream/src/Algorithm2.h": "c291e05df971bc05f0830c49da233259e5429884a7b4c2b69b79af14303489f8",
+    "upstream/src/Algorithm1.h": "bd1ad8f2855f8578b6756cc13805076e44b86d2c70a52d6cebe93a30b76efad4",
+    "upstream/src/Bloomier.h": "1c63c1b786256cf593305bb811ff6174328ee9cc3b8f762ec718796b2e986d2d",
+    "upstream/src/MurmurHash.h": "3edec01faea67b099c631dc46056a13cecb50e140047672192df92e60dd31585",
+    "build/include/Algorithm1.h": "bd1ad8f2855f8578b6756cc13805076e44b86d2c70a52d6cebe93a30b76efad4",
+    "build/include/Bloomier.h": "8200c9b4bd6897784a7fec9362ead0fba3d2d42119a69c2373b67fd83e78536d",
+    "build/include/MurmurHash.h": "3edec01faea67b099c631dc46056a13cecb50e140047672192df92e60dd31585"
+  }
+}

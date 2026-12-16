@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-16",
+  "native_browser": "Chrome browser1, tab1133860061",
+  "local_url": "http://127.0.0.1:4733/",
+  "passed_observations": [
+    "Desktop opening screenshot: readable asymmetric serif layout and primary condition bars",
+    "Ratio16 and seed53 selection changed totals; unseen25 and hot0 changed to corresponding saved case",
+    "All four policy selectors rendered corresponding prefix counters",
+    "Slider End selected event160; previous selected159; play advanced to160 and returned to Play prefix with Next disabled",
+    "Playback advanced3 to39 and explicit Previous stopped it",
+    "Note saved, seed changed away/back, note restored; Clear emptied note",
+    "Download event observed, but browser returned no readable download path",
+    "390x844 screenshot opening and control desk; document width390; no page-level horizontal overflow",
+    "Mobile route changes to readable vertical nodes; screenshot lower route/playback reviewed",
+    "Source/limits disclosure opened and retained conventional-cache and immutable-membership limitations",
+    "Captured console error log empty",
+    "Temporary viewport override reset"
+  ],
+  "manual_gaps": [
+    "No spoken screen-reader audit",
+    "No OS reduced-motion emulation; source fallback only inspected",
+    "No exhaustive48stream-by4policy native interaction sweep",
+    "Download contents unverified because path unavailable",
+    "No data-load fault injection or storage-denial test",
+    "No formal contrast audit or performance score"
+  ],
+  "guidance": "UI Normal first180lines and routing first145lines, Humanizer and Clean Slop opening guidance; not claimed full fresh skill audit. Unslop-style qualitative hierarchy review, no standalone Unslop tool executed."
+}

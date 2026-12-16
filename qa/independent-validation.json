@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "independence": "No collector imports; bounded recency list versus OrderedDict, modular-inverse ground truth versus positive-key set",
+  "configurations": 12,
+  "streams": 48,
+  "queries_reconstructed": 960000,
+  "policy_decisions_replayed": 3840000,
+  "conventional_candidate_control_equal_streams": 48,
+  "frozen_paths_unchanged": 22,
+  "source_filter_verdicts_independently_recomputed": false,
+  "scope": "Validates saved source outputs, generator, truth and policy arithmetic; not a second C++ filter implementation or theorem proof."
+}

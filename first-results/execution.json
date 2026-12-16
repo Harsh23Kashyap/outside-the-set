@@ -1,0 +1,116 @@
+{
+  "state": "complete",
+  "started": 1797410956.396686,
+  "configurations": [
+    {
+      "configuration": 0,
+      "ratio": 2,
+      "seed": 3,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 3583290,
+      "seconds": 1.0918059349060059
+    },
+    {
+      "configuration": 1,
+      "ratio": 2,
+      "seed": 13,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 3583183,
+      "seconds": 0.7022819519042969
+    },
+    {
+      "configuration": 2,
+      "ratio": 2,
+      "seed": 53,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 3583694,
+      "seconds": 0.7111258506774902
+    },
+    {
+      "configuration": 3,
+      "ratio": 4,
+      "seed": 3,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 4777866,
+      "seconds": 0.8390862941741943
+    },
+    {
+      "configuration": 4,
+      "ratio": 4,
+      "seed": 13,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 4778081,
+      "seconds": 0.7254252433776855
+    },
+    {
+      "configuration": 5,
+      "ratio": 4,
+      "seed": 53,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 4778806,
+      "seconds": 0.7310540676116943
+    },
+    {
+      "configuration": 6,
+      "ratio": 8,
+      "seed": 3,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 5972798,
+      "seconds": 0.7744991779327393
+    },
+    {
+      "configuration": 7,
+      "ratio": 8,
+      "seed": 13,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 5972707,
+      "seconds": 0.7650322914123535
+    },
+    {
+      "configuration": 8,
+      "ratio": 8,
+      "seed": 53,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 5975073,
+      "seconds": 0.7655150890350342
+    },
+    {
+      "configuration": 9,
+      "ratio": 16,
+      "seed": 3,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 7168195,
+      "seconds": 0.8562560081481934
+    },
+    {
+      "configuration": 10,
+      "ratio": 16,
+      "seed": 13,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 7170532,
+      "seconds": 0.881645917892456
+    },
+    {
+      "configuration": 11,
+      "ratio": 16,
+      "seed": 53,
+      "state": "complete",
+      "returncode": 0,
+      "logical_bits": 7169290,
+      "seconds": 0.8490068912506104
+    }
+  ],
+  "ended": 1797410966.741049,
+  "seconds": 10.34436297416687
+}

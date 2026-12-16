@@ -1,0 +1,38 @@
+{
+  "fixture": "One false-positive negative, 300 other negatives, repeat, positive",
+  "metrics": {
+    "unsafe": {
+      "errors": 2,
+      "probes": 0,
+      "filter_evaluations": 303,
+      "hits": 0,
+      "admissions": 0,
+      "evictions": 0
+    },
+    "verify_all": {
+      "errors": 0,
+      "probes": 3,
+      "filter_evaluations": 303,
+      "hits": 0,
+      "admissions": 0,
+      "evictions": 0
+    },
+    "all_negative": {
+      "errors": 0,
+      "probes": 3,
+      "filter_evaluations": 303,
+      "hits": 0,
+      "admissions": 302,
+      "evictions": 46
+    },
+    "candidate_negative": {
+      "errors": 0,
+      "probes": 2,
+      "filter_evaluations": 302,
+      "hits": 1,
+      "admissions": 1,
+      "evictions": 0
+    }
+  },
+  "passed": true
+}

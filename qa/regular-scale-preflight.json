@@ -1,0 +1,18 @@
+[
+  {
+    "n_positive": 65536,
+    "n_negative": 262144,
+    "returncode": 0,
+    "stdout": "-1\n",
+    "stderr": "",
+    "technical_only": true
+  },
+  {
+    "n_positive": 1048576,
+    "n_negative": 4194304,
+    "returncode": 0,
+    "stdout": "4777594\n1\n0\n0\n",
+    "stderr": "",
+    "technical_only": true
+  }
+]

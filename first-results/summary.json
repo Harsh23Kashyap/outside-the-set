@@ -1,0 +1,31 @@
+{
+  "planned_filters": 12,
+  "successful_filters": 12,
+  "retained_streams": 48,
+  "primary_filters": 12,
+  "primary_saved_probes": [
+    1808,
+    1874,
+    1948,
+    985,
+    954,
+    1043,
+    588,
+    546,
+    514,
+    283,
+    232,
+    244
+  ],
+  "primary_mean_saved_probe_fraction": 0.0459125,
+  "primary_fixes": 12,
+  "primary_regressions": 0,
+  "primary_ties": 0,
+  "unsafe_errors": 49523,
+  "safe_arm_errors": {
+    "verify_all": 0,
+    "all_negative": 0,
+    "candidate_negative": 0
+  },
+  "generalization": "Fixed authored immutable-positive-set query streams only; ordinary negative-cache admission, no novel filter or speedup claim."
+}
