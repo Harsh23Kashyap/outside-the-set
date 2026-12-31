@@ -11,3 +11,16 @@
   white-space: nowrap;
   border: 0;
 }
+
+@media (max-width: 480px) {
+  .opening > * { min-width: 0; }
+  .controls { grid-template-columns: minmax(0, 1fr); }
+  .controls fieldset { min-width: 0; }
+  :is(.controls, .replay-top) label:has(> select) { min-width: 0; overflow: clip; }
+  :is(.controls, .replay-top) select { width: 100%; min-width: 0; min-height: 1.65em; }
+  :is(.controls, .replay-top) select:focus-visible { outline-offset: -3px; }
+  .opening h1 {
+    font-size: clamp(2.35rem, 11vw, 3.1rem);
+    overflow-wrap: anywhere;
+  }
+}
