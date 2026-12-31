@@ -68,12 +68,17 @@ function render() {
   readNote();
   renderEvent();
 }
-function renderEvent() {
+function announceQuery(prefix = '') {
+  const count = selected().events.length;
+  $('replay-announcement').textContent = `${prefix}Query ${position + 1} of ${count}. ${$('event-description').textContent}`;
+}
+function renderEvent(announce = true) {
   const record = selected();
   const event = record.events[position];
   const policyIndex = Number($('arm').value);
   const [answer, cached, probe, cacheSize, cumulative] = event[4 + policyIndex];
   $('step').value = position;
+  $('step').setAttribute('aria-valuetext', `Query ${position + 1} of ${record.events.length}`);
   $('step-label').textContent = `${position + 1} / ${record.events.length}`;
   $('previous').disabled = position === 0;
   $('next').disabled = position === record.events.length - 1;
@@ -91,6 +96,7 @@ function renderEvent() {
   const origin = {positive: 'A positive key', known: 'A known negative key', unseen: 'A negative key outside the construction universe'}[event[1]];
   const action = cached ? 'The negative cache answers without a filter or backend lookup.' : probe ? `The filter says yes; verification finds the key ${event[3] ? 'present' : 'absent'}.` : `The static filter says ${event[2] ? 'yes' : 'no'}; no backend lookup is made.`;
   $('event-description').textContent = `${origin}. ${action} ${answer === event[3] ? 'Correct answer.' : 'Wrong answer.'}`;
+  if (announce) announceQuery();
   $('prefix-note').textContent = `Prefix only: query ${position + 1} of 160 saved events. This policy has made ${cumulative} backend probes so far; cache occupancy ${cacheSize} / 256. Totals above cover all 20,000 queries.`;
 }
 function routeLayout() {
@@ -143,14 +149,21 @@ $('step').addEventListener('input', () => { stop(); position = Number($('step').
 $('previous').addEventListener('click', () => { stop(); position = Math.max(0, position - 1); renderEvent(); });
 $('next').addEventListener('click', () => { stop(); position = Math.min(159, position + 1); renderEvent(); });
 $('play').addEventListener('click', () => {
-  if (timer) return stop();
+  if (timer) {
+    stop();
+    announceQuery('Playback paused. ');
+    return;
+  }
   if (motion.matches) return;
   if (position === 159) position = 0;
   $('play').textContent = 'Pause';
   timer = setInterval(() => {
     position = Math.min(159, position + 1);
-    renderEvent();
-    if (position === 159) stop();
+    renderEvent(false);
+    if (position === 159) {
+      stop();
+      announceQuery('Playback finished. ');
+    }
   }, 130);
 });
 $('save').addEventListener('click', () => {
